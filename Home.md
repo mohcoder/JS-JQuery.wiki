@@ -1,4 +1,6 @@
+
 Welcome to the JS-JQuery wiki!
+***
 Developed by Mohammed Zaher
 ***
 
