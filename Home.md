@@ -11,6 +11,9 @@ Developed by Mohammed Zaher
 * JavaScript used to make sure you answered all questions.
 * If you missed a question you will get an alert.
 * You will get final score after finishing all questions.
+
+***
+
 ***
 ### 2. JQuery Content Slider
 * Content Slider containing both images and text.
