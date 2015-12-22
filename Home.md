@@ -29,19 +29,26 @@ Developed by Mohammed Zaher
 * A responsive searchbar 
 * Next & Previous buttons 
 * Using Fancybox
+
 ***
 ***
+
 ###4.Accordion Slider
 * Using slideToggle() function and slideUp() to show the clicked menu and hide the others
+
 ***
 ***
+
 ### 5.Shoutbox
 * Built using php 
 * Using ajax() to fill up the contents from the database
+
 ***
 ***
+
 ### 6.Thumbslider
 * Apple like Thumslider
 * Autoslider 
 * Fixed footer using jquery to set the horizontal and vertical css aligning 
+
 ***
