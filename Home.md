@@ -20,8 +20,10 @@ Developed by Mohammed Zaher
 * You can click the right or left arrow to move the contents
 * Using JQuery to show only one slide div, then click on arrows imgs to hide the active one and show the next or previous div
 * Autoslider with a changable speed
+
 ***
 ***
+
 ### 3.Youtube API Search Engine
 * Using youtube API v3 
 * A responsive searchbar 
